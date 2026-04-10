@@ -1,0 +1,5 @@
+path: C:\Users\USER\Desktop\Retail_Vision_Final\yolo_dataset
+train: images
+val: images
+names:
+  0: Product
